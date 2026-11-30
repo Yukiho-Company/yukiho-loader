@@ -21,7 +21,7 @@
     "runtime.Registry"
   ],
   "validation": {
-    "scope": "Single-client HTTP initialization with local application reads blocked",
+    "scope": "Single-client public HTTP startup and actual lobby reconnection; second PC unverified",
     "logicSuites": 72,
     "logicCases": 1556,
     "loaderFixtures": 10,
@@ -29,8 +29,8 @@
     "localApplicationReads": 0,
     "uiCreated": true,
     "rollbackPassed": true,
-    "publicHttpTested": false,
-    "teleportTested": false,
+    "publicHttpTested": true,
+    "teleportTested": true,
     "otherComputerTested": false
   }
 }
