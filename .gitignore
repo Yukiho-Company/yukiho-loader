@@ -1,6 +1,7 @@
 /*
-!/.gitignore
 !/Loader.lua
 !/Run.luau
-!/release.json
 !/README.md
+!/release.json
+!/releases/
+!/.gitignore

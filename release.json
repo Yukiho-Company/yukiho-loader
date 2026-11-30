@@ -1,8 +1,36 @@
 {
-  "schemaVersion": 2,
-  "distribution": "public-bootstrap-private-local-build",
-  "loaderUrl": "https://raw.githubusercontent.com/LS-Corporation/chased-loader/main/Loader.lua",
-  "loaderSha256": "0a39227727d2ae209450d51f928d6784d568c4a98057e9e204a3d231b18c6a52",
-  "requiresLocalBuild": "Chased/Chased.luau",
-  "applicationIncluded": false
+  "distribution": "keyless-online-obfuscated",
+  "published": true,
+  "runtimeValidated": true,
+  "applicationIncluded": true,
+  "originalSourceIncluded": false,
+  "publicationApproved": true,
+  "requiresLocalBuild": false,
+  "release": "releases/27ba0c2c3dc97f0d/Chased.luau",
+  "bundleSha256": "27ba0c2c3dc97f0d99ee6de4469a615d02388aef12f433c14e4bf1b2cc0de731",
+  "loaderSha256": "bf1daeadc21a6f6e21ada6614490e09235e679a78dcbac1320c6b4ca204b33e1",
+  "sourceCommit": "3a7f92d7b845af52c6c5c8f772243f02d46a9daa",
+  "obfuscatorCommit": "a98c50165f2a53f6d765a82eee60dfea53803445",
+  "steps": [
+    "Vmify",
+    "EncryptStrings (HoistVmStrings)",
+    "ConstantArray",
+    "WrapInFunction"
+  ],
+  "nativeProfileModules": [
+    "runtime.Registry"
+  ],
+  "validation": {
+    "scope": "Single-client HTTP initialization with local application reads blocked",
+    "logicSuites": 72,
+    "logicCases": 1556,
+    "loaderFixtures": 10,
+    "httpBootPassed": true,
+    "localApplicationReads": 0,
+    "uiCreated": true,
+    "rollbackPassed": true,
+    "publicHttpTested": false,
+    "teleportTested": false,
+    "otherComputerTested": false
+  }
 }
