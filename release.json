@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 2,
+  "distribution": "public-bootstrap-private-local-build",
+  "loaderUrl": "https://raw.githubusercontent.com/LS-Corporation/chased-loader/main/Loader.lua",
+  "loaderSha256": "0a39227727d2ae209450d51f928d6784d568c4a98057e9e204a3d231b18c6a52",
+  "requiresLocalBuild": "Chased/Chased.luau",
+  "applicationIncluded": false
+}
