@@ -1,36 +1,28 @@
 {
+  "product": "Yukiho Hub",
   "distribution": "keyless-online-obfuscated",
-  "published": true,
-  "runtimeValidated": true,
+  "requiresLocalBuild": false,
   "applicationIncluded": true,
   "originalSourceIncluded": false,
-  "publicationApproved": true,
-  "requiresLocalBuild": false,
-  "release": "releases/27ba0c2c3dc97f0d/Chased.luau",
-  "bundleSha256": "27ba0c2c3dc97f0d99ee6de4469a615d02388aef12f433c14e4bf1b2cc0de731",
-  "loaderSha256": "bf1daeadc21a6f6e21ada6614490e09235e679a78dcbac1320c6b4ca204b33e1",
-  "sourceCommit": "3a7f92d7b845af52c6c5c8f772243f02d46a9daa",
+  "release": "releases/17678111df7ac26a/Yukiho.luau",
+  "bundleSha256": "17678111df7ac26ae6ee0a29ff7782e508d31dbabb8c42b09c6a7443bea77697",
+  "loaderSha256": "84aae69bf65ccadcc1e4b4477777293c84bb230f442379305056a39b0c755254",
+  "brandSha256": "5f81c654e07afe88c7e388e850aff72d3725ab25455fe7d20be84fa7693e6924",
+  "sourceBuildSha256": "d48395ff2ace1fbefd37b72efd04ae63aff251c375ecde6ce1fa42d11ed0585f",
   "obfuscatorCommit": "a98c50165f2a53f6d765a82eee60dfea53803445",
-  "steps": [
-    "Vmify",
-    "EncryptStrings (HoistVmStrings)",
-    "ConstantArray",
-    "WrapInFunction"
-  ],
   "nativeProfileModules": [
     "runtime.Registry"
   ],
+  "previousPublicCommit": "b617aee7f942be0f9ce1bed72f1546e88fb4b386",
+  "sourceCommit": "bb995e4d13f07a34b571c6d66dedbb8001a52b34",
+  "publicationApproved": true,
   "validation": {
-    "scope": "Single-client public HTTP startup and actual lobby reconnection; second PC unverified",
-    "logicSuites": 72,
-    "logicCases": 1556,
-    "loaderFixtures": 10,
-    "httpBootPassed": true,
-    "localApplicationReads": 0,
-    "uiCreated": true,
-    "rollbackPassed": true,
-    "publicHttpTested": true,
-    "teleportTested": true,
-    "otherComputerTested": false
+    "officialLuauCompile": true,
+    "brandFixturesSource": 18,
+    "brandFixturesObfuscated": 18,
+    "loaderFixtures": 12,
+    "jsTests": 60,
+    "liveRoblox": false,
+    "secondComputer": false
   }
 }
