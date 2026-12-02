@@ -4,7 +4,7 @@ local env=getgenv()
 local boot=env.__YUKIHO_BOOT or env.__CHASED_BOOT or env.__LS_AA_BOOT or {}
 local current=env.__YUKIHO or env.__CHASED or env.__LS_AA
 if current and current.productName=="Yukiho Hub"and not boot.replace then return current end
-local ok,source=pcall(function()return game:HttpGet("https://raw.githubusercontent.com/Yukiho-Company/yukiho-loader/main/releases/de3741889d083ac8/Yukiho.luau")end)
+local ok,source=pcall(function()return game:HttpGet("https://raw.githubusercontent.com/Yukiho-Company/yukiho-loader/main/releases/90539fb9187ad0bc/Yukiho.luau")end)
 assert(ok and type(source)=="string"and #source>0,"Yukiho Hub: download unavailable; try again later")
 assert(#source<=16*1024*1024,"Yukiho Hub: invalid download size")
 local chunk=loadstring(source,"@Yukiho/online")
