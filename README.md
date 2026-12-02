@@ -11,11 +11,19 @@ Yukiho Hub brings account presets, unit management, macros and gameplay controls
 - Saved profiles, appearance settings and a draggable circular launcher.
 - Hub integration and configurable Discord notifications.
 
+## Quick start
+
+Open Anime Adventures in Potassium and execute:
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Yukiho-Company/yukiho-loader/main/Loader.lua"))()
+```
+
+The online loader downloads the application. No key or manually copied application file is required. Restart the Roblox session before testing an updated release if Yukiho is already loaded.
+
 ## Local use
 
-Distribution is currently private. Use the installed **Yukiho.luau** script in Potassium's Scripts list. It loads `Yukiho/Yukiho.luau` from the executor workspace.
-
-The application must be installed on each computer. The previous public HTTP loader is no longer the supported entry point. Do not place GitHub tokens in an executor script.
+An existing local installation remains supported: run **Yukiho.luau** in Potassium's Scripts list to load `Yukiho/Yukiho.luau` from the executor workspace.
 
 The application and development documentation are maintained in the private [Yukiho Hub repository](https://github.com/Yukiho-Company/yukiho-hub).
 
