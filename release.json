@@ -4,17 +4,17 @@
   "requiresLocalBuild": false,
   "applicationIncluded": true,
   "originalSourceIncluded": false,
-  "release": "releases/17678111df7ac26a/Yukiho.luau",
-  "bundleSha256": "17678111df7ac26ae6ee0a29ff7782e508d31dbabb8c42b09c6a7443bea77697",
-  "loaderSha256": "84aae69bf65ccadcc1e4b4477777293c84bb230f442379305056a39b0c755254",
+  "release": "releases/de3741889d083ac8/Yukiho.luau",
+  "bundleSha256": "de3741889d083ac83650670fa977f731ff6ec2aab16b55d1f3d98ae1dd3b469a",
+  "loaderSha256": "10ad86d463f5a4ed961d44d63a30873a352049f09b77e47046fafec755971cf9",
   "brandSha256": "5f81c654e07afe88c7e388e850aff72d3725ab25455fe7d20be84fa7693e6924",
-  "sourceBuildSha256": "d48395ff2ace1fbefd37b72efd04ae63aff251c375ecde6ce1fa42d11ed0585f",
+  "sourceBuildSha256": "dc7a3c4837fd0f46eb58e7b482ae6e8a93418ab9e8be057f239a767503ebc00f",
   "obfuscatorCommit": "a98c50165f2a53f6d765a82eee60dfea53803445",
   "nativeProfileModules": [
     "runtime.Registry"
   ],
-  "previousPublicCommit": "b617aee7f942be0f9ce1bed72f1546e88fb4b386",
-  "sourceCommit": "bb995e4d13f07a34b571c6d66dedbb8001a52b34",
+  "previousPublicCommit": "da214e06622639e640be1f84d622f850db39dddb",
+  "sourceCommit": "e6a75db7494c38d477e9929d56989dd4ab87598f",
   "publicationApproved": true,
   "validation": {
     "officialLuauCompile": true,

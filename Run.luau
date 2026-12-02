@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/LS-Corporation/yukiho-loader/main/Loader.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Yukiho-Company/yukiho-loader/main/Loader.lua"))()

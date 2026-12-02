@@ -3,7 +3,7 @@
 ![Yukiho Hub](assets/yukiho-icon.png)
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/LS-Corporation/yukiho-loader/main/Loader.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Yukiho-Company/yukiho-loader/main/Loader.lua"))()
 ```
 
 Open Anime Adventures in a supported executor. This loader downloads the complete obfuscated application. No local application files or key are required.
