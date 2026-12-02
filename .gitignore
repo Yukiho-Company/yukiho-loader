@@ -6,3 +6,6 @@
 !/releases/
 !/assets/
 !/.gitignore
+!/docs/
+/docs/*
+!/docs/THIRD-PARTY-TOOLS.md

@@ -2,14 +2,23 @@
 
 ![Yukiho Hub](assets/yukiho-icon.png)
 
-```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Yukiho-Company/yukiho-loader/main/Loader.lua"))()
-```
+Yukiho Hub brings account presets, unit management, macros and gameplay controls together in a clean interface for Anime Adventures.
 
-Open Anime Adventures in a supported executor. This loader downloads the complete obfuscated application. No local application files or key are required.
+## Features
 
-Formerly Chased Hub. Existing profile data, legacy configuration imports and the old API alias remain compatible.
+- Organized navigation for Macro, Auto Play, Join, Priority, Game, Lobby, Webhook, Misc and Settings.
+- Configurable account goals, automatic team preparation and path-based placement.
+- Saved profiles, appearance settings and a draggable circular launcher.
+- Hub integration and configurable Discord notifications.
 
-This is a keyless release for personal use and friends. Anyone with the URL can download or execute it. Obfuscation is not access control; Luarmor is not active. Source code, credentials and account data are excluded.
+## Local use
 
-Built with Prometheus by Elias Oelschner, https://github.com/prometheus-lua/Prometheus, pinned at `a98c50165f2a53f6d765a82eee60dfea53803445`.
+Distribution is currently private. Use the installed **Yukiho.luau** script in Potassium's Scripts list. It loads `Yukiho/Yukiho.luau` from the executor workspace.
+
+The application must be installed on each computer. The previous public HTTP loader is no longer the supported entry point. Do not place GitHub tokens in an executor script.
+
+The application and development documentation are maintained in the private [Yukiho Hub repository](https://github.com/Yukiho-Company/yukiho-hub).
+
+## Repository notes
+
+Earlier packaged releases are retained here for version history. Technical information about the packaging tool is separated into [third-party tooling notices](docs/THIRD-PARTY-TOOLS.md).
