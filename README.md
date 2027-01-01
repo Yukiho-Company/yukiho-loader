@@ -2,7 +2,16 @@
 
 ![Yukiho Hub](assets/yukiho-icon.png)
 
-Yukiho Hub brings account presets, unit management, macros and gameplay controls together in a clean interface for Anime Adventures.
+Yukiho Hub brings account presets, unit management, macros and gameplay controls together in a clean interface for several Roblox anime games.
+
+## Supported games
+
+- Anime Adventures
+- Anime Crusaders X
+- Shinobi Origins
+- Anime Pixel Legends
+
+The same loader detects the current game and opens the matching menu.
 
 ## Features
 
@@ -13,7 +22,7 @@ Yukiho Hub brings account presets, unit management, macros and gameplay controls
 
 ## Quick start
 
-Open Anime Adventures in Potassium and execute:
+Open one of the supported games in Potassium and execute:
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Yukiho-Company/yukiho-loader/main/Loader.lua"))()
